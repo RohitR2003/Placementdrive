@@ -4,6 +4,7 @@
 .Headings{
   text-align: center;
   background-color: red;
+  border-radius: 50px;
 }
 .List{
  align-items: center;
